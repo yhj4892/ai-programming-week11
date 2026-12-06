@@ -39,6 +39,7 @@ python -m pytest --cov=load_scores --cov-report=term-missing
 | `bug3_logic.py`, `test_ai_bug.py` | 수정 전 버그와 이를 드러내는 예상 실패 테스트 |
 | `fixed_logic.py`, `test_fixed.py` | 수정한 로직과 회귀 테스트 |
 | `prompts.txt` | A/B/함정 프롬프트 원문 |
+| `워크시트 여섯장, 한문단.pdf` | 워크시트 여섯 장과 한 문단의 제출용 PDF |
 | `LICENSE` | MIT 라이선스 |
 
 ## 만든 사람
